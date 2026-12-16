@@ -119,13 +119,15 @@ begin contributing to to the project.
 
 # Release Process
 
-1. Make sure your worktree is clean and up to date with `main`. Decide the next
-   semantic version and bump the package version in `pyproject.toml` before
-   creating the release. For example, increment the patch version with:
+1. Start from an up-to-date `main`. Decide the next semantic version and bump
+   the package version in `pyproject.toml` before creating the release.
+   For a patch release, drop the ".devN" suffix from the version with:
 
    ```shell
    poetry version patch
    ```
+
+   Do not run it more than once; that will bump the patch version.
 
    Use `poetry version minor` or `poetry version major` for those increments, or
    provide an explicit version with `poetry version <version>`. Check the
@@ -151,7 +153,8 @@ begin contributing to to the project.
    [Trusted Publishing](https://docs.pypi.org/trusted-publishers/).
 
 5. Confirm the workflow completes successfully. It also opens a PR that bumps
-   `main` to the next dev version (for example, `0.2.2.dev0`); review and merge it.
+   `main` to the next patch dev version (for example, `0.2.1` --> `0.2.2.dev0`);
+   review and merge it.
 
 # Developer Certificate of Origin (DCO)
 
