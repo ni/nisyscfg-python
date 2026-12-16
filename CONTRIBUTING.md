@@ -133,6 +133,11 @@ begin contributing to to the project.
    provide an explicit version with `poetry version <version>`. Check the
    resulting version with `poetry version`, then commit.
 
+   Update CHANGELOG.md:
+   * Delete empty (i.e. No changes) sub-sections under "Unreleased" section
+   * Change the "Unreleased" header to the version of the release
+   * Commit to branch
+
    Create a PR and merge the change to `main`.
 
 2. Before release, confirm CI passes, including the unit-test matrix across
